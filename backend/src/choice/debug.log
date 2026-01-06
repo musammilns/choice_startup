@@ -1,0 +1,6 @@
+INFO 2025-11-09 13:38:25,395 autoreload Watching for file changes with StatReloader
+INFO 2025-11-09 13:38:34,220 autoreload C:\Users\musam\OneDrive\Videos\Documents\startup\backend\src\choice\settings.py changed, reloading.
+INFO 2025-11-09 13:38:34,877 autoreload Watching for file changes with StatReloader
+ERROR 2025-11-09 13:39:08,212 log Internal Server Error: /api/v1/auth/send-phone-otp/
+ERROR 2025-11-09 13:39:08,213 basehttp "POST /api/v1/auth/send-phone-otp/ HTTP/1.1" 500 93
+INFO 2025-11-09 13:39:35,736 autoreload C:\Users\musam\OneDrive\Videos\Documents\startup\backend\src\choice\settings.py changed, reloading.
